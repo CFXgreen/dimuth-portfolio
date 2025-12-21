@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dimuth Panditharatne - Engineering Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Portfolio Website -->
+    <nav class="portfolio-nav">
+        <div class="nav-container">
+            <div class="logo">Dimuth Panditharatne</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="portfolio-hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Dimuth Panditharatne</h1>
+            <p class="hero-subtitle">PhD Candidate in Agricultural & Biosystems Engineering<br>Machine Learning | Signal Processing | Engineering Research</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="downloadResume()">Download Resume</button>
+                <a href="#projects" class="btn btn-outline">View Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="portfolio-section">
+        <div class="section-container">
+            <h2 class="section-title">About Me</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center; font-size: 1.1rem; line-height: 1.8;">
+                <p>I'm a PhD candidate at the University of Wisconsin-Madison, specializing in Agricultural & Biosystems Engineering. My research focuses on developing machine learning solutions for livestock monitoring and agricultural optimization using advanced sensor technologies.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="portfolio-section">
+        <div class="section-container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3 class="project-title">Dairy Cow Heat Stress Analysis</h3>
+                    <p class="project-tech">R, Machine Learning, SQL</p>
+                    <p>Engineered a predictive model to identify heat stress events in livestock using random forest algorithms. Developed feature engineering techniques to process physiological data and reduce false positive alerts by 35%.</p>
+                    <p><strong>Duration:</strong> June 2024 – Present</p>
+                </div>
+                
+                <div class="project-card">
+                    <h3 class="project-title">UWB Signal Optimization System</h3>
+                    <p class="project-tech">Python, Signal Processing</p>
+                    <p>Designed and analyzed a 16-tag/16-anchor Ultra-Wideband system layout to optimize sensor placement in agricultural settings. Visualized signal collision data to reduce interference patterns.</p>
+                    <p><strong>Duration:</strong> 2023</p>
+                </div>
+                
+                <div class="project-card">
+                    <h3 class="project-title">Graduate Research Portfolio</h3>
+                    <p class="project-tech">R, Machine Learning, UWB Systems</p>
+                    <p>Comprehensive research focusing on livestock monitoring technologies, combining machine learning pipelines with advanced sensor integration for agricultural applications.</p>
+                    <p><strong>Duration:</strong> Jan 2021 – Present</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="portfolio-section">
+        <div class="section-container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <p>R (Advanced), Python, SQL, C++, MATLAB</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Engineering Software</h3>
+                    <p>SolidWorks, AutoCAD, PhotoView 360, Simulink</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Research Tools</h3>
+                    <p>UWB Systems, Sensor Integration, Life Cycle Assessment (LCA)</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Documentation</h3>
+                    <p>LaTeX, Microsoft Office Suite, Academic Writing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="portfolio-section">
+        <div class="section-container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-links">
+                <a href="mailto:panditharatn@wisc.edu" class="contact-link">
+                    📧 Email
+                </a>
+                <a href="#" class="contact-link">
+                    💼 LinkedIn
+                </a>
+                <a href="#" class="contact-link">
+                    🔗 GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Content (Hidden, for PDF generation) -->
+    <div class="resume-content">
+        <header>
+            <h1>Dimuth Panditharatne</h1>
+            <div class="contact-info">
+                xxx-xxx-xxxx | 
+                <a href="mailto:panditharatn@wisc.edu">panditharatn@wisc.edu</a> | 
+                <a href="#">linkedin.com/in/dimuth</a> | 
+                <a href="#">github.com/dimuth</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>Education</h2>
+            
+            <div class="entry">
+                <div class="row">
+                    <span class="primary-text">University of Wisconsin-Madison</span>
+                    <span class="location-date">Madison, WI</span>
+                </div>
+                <div class="row">
+                    <span class="secondary-text">PhD in Agricultural & Biosystems Engineering</span>
+                    <span class="location-date">Expected Dec 2025</span>
+                </div>
+                <ul>
+                   <li><strong>Dissertation:</strong> [Insert Dissertation Title Here]</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="row">
+                    <span class="primary-text">University Name</span>
+                    <span class="location-date">Location, State</span>
+                </div>
+                <div class="row">
+                    <span class="secondary-text">Bachelor of Science in Engineering</span>
+                    <span class="location-date">May 2020</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+
+            <div class="entry">
+                <div class="row">
+                    <span class="primary-text">Graduate Research Assistant</span>
+                    <span class="location-date">Jan 2021 – Present</span>
+                </div>
+                <div class="row">
+                    <span class="secondary-text">University of Wisconsin-Madison</span>
+                    <span class="location-date">Madison, WI</span>
+                </div>
+                <ul>
+                    <li>Developed a heat alarm model for dairy cows using machine learning pipelines in R to process physiological data.</li>
+                    <li>Conducted feature engineering on large datasets to improve model accuracy and reduce false positive alerts.</li>
+                    <li>Designed and analyzed a 16-tag/16-anchor Ultra-Wideband (UWB) system layout to optimize sensor placement.</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="row">
+                    <span class="primary-text">Engineering Intern</span>
+                    <span class="location-date">May 2019 – Aug 2019</span>
+                </div>
+                <div class="row">
+                    <span class="secondary-text">Previous Company Name</span>
+                    <span class="location-date">City, State</span>
+                </div>
+                <ul>
+                    <li>Created custom material profiles in SolidWorks for specialized engineering components to ensure accurate stress testing.</li>
+                    <li>Collaborated with senior engineers to draft technical documentation and lifecycle assessment reports.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            
+            <div class="entry">
+                <div class="row">
+                    <span><span class="primary-text">Dairy Cow Heat Stress Analysis</span> | <span class="secondary-text">R, Machine Learning, SQL</span></span>
+                    <span class="location-date">June 2024 – Present</span>
+                </div>
+                <ul>
+                    <li>Engineered a predictive model to identify heat stress events in livestock, utilizing random forest algorithms.</li>
+                    <li>Visualized complex physiological data trends to present findings to academic committees.</li>
+                </li>
+            </div>
+
+            <div class="entry">
+                <div class="row">
+                    <span><span class="primary-text">UWB Signal Optimization</span> | <span class="secondary-text">Python, Signal Processing</span></span>
+                    <span class="location-date">2023</span>
+                </div>
+                <ul>
+                    <li>Visualized signal collision data for a multi-tag UWB system to reduce interference in agricultural settings.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-section">
+                <span class="skill-label">Languages:</span> R (Advanced), Python, SQL, C++, MATLAB<br>
+                <span class="skill-label">Engineering Software:</span> SolidWorks, AutoCAD, PhotoView 360, Simulink<br>
+                <span class="skill-label">Research Tools:</span> UWB Systems, Sensor Integration, Life Cycle Assessment (LCA)<br>
+                <span class="skill-label">Documentation:</span> LaTeX, Microsoft Office Suite, Academic Writing
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
