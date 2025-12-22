@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dimuth Panditharatne - Agricultural Engineering Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons.js"></script>
 </head>
 <body>
     <!-- Sidebar Navigation -->
@@ -13,7 +15,6 @@
             <a href="#about" class="nav-item active">About</a>
             <a href="#experience" class="nav-item">Experience</a>
             <a href="#skills" class="nav-item">Skills</a>
-            <a href="#contact" class="nav-item">Contact</a>
         </nav>
     </aside>
 
@@ -22,11 +23,17 @@
         <!-- Hero Section -->
         <section id="about" class="hero-section">
             <h1 class="hero-name">Dimuth Panditharatne</h1>
-            <p class="hero-location">📍 Madison, WI, USA</p>
+            <p class="hero-location"><ion-icon name="location"></ion-icon> Madison, WI, USA</p>
             <div class="hero-links">
-                <a href="mailto:panditharatn@wisc.edu" class="icon-link" title="Email">✉️</a>
-                <a href="#" class="icon-link" title="LinkedIn">💼</a>
-                <a href="#" class="icon-link" title="GitHub">🔗</a>
+                <a href="mailto:panditharatn@wisc.edu" class="contact-card-inline">
+                    <span class="contact-icon"><ion-icon name="mail-outline"></ion-icon></span>
+                </a>
+                <a href="#" class="contact-card-inline">
+                    <span class="contact-icon"><ion-icon name="logo-linkedin"></ion-icon></span>
+                </a>
+                <a href="#" class="contact-card-inline">
+                    <span class="contact-icon"><ion-icon name="logo-github"></ion-icon></span>
+                </a>
             </div>
 
             <div class="about-section">
@@ -237,25 +244,6 @@
                 </div>
             </div>
         </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="content-section">
-            <h2 class="section-heading">Get In Touch</h2>
-            <div class="contact-cards">
-                <a href="mailto:panditharatn@wisc.edu" class="contact-card">
-                    <span class="contact-icon">📧</span>
-                    <span>Email</span>
-                </a>
-                <a href="#" class="contact-card">
-                    <span class="contact-icon">💼</span>
-                    <span>LinkedIn</span>
-                </a>
-                <a href="#" class="contact-card">
-                    <span class="contact-icon">🔗</span>
-                    <span>GitHub</span>
-                </a>
-            </div>
-        </section>
     </main>
 
     <!-- Resume Content (Hidden, for PDF generation) -->
@@ -346,5 +334,7 @@
     </div>
 
     <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </body>
 </html>
