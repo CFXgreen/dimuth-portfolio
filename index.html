@@ -7,107 +7,256 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Portfolio Website -->
-    <nav class="portfolio-nav">
-        <div class="nav-container">
-            <div class="logo">Dimuth Panditharatne</div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Research</a></li>
-                <li><a href="#skills">Expertise</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <nav class="sidebar-nav">
+            <a href="#about" class="nav-item active">About</a>
+            <a href="#experience" class="nav-item">Experience</a>
+            <a href="#skills" class="nav-item">Skills</a>
+            <a href="#contact" class="nav-item">Contact</a>
+        </nav>
+    </aside>
 
-    <section class="portfolio-hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Dimuth Panditharatne</h1>
-            <p class="hero-subtitle">PhD Candidate in Agricultural & Biosystems Engineering<br>Precision Agriculture · Machine Learning · Sensor Systems</p>
-            <div class="cta-buttons">
-                <button class="btn btn-primary" onclick="downloadResume()">Download Resume</button>
-                <a href="#projects" class="btn btn-outline">View Research</a>
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="about" class="hero-section">
+            <h1 class="hero-name">Dimuth Panditharatne</h1>
+            <p class="hero-location">📍 Madison, WI, USA</p>
+            <div class="hero-links">
+                <a href="mailto:panditharatn@wisc.edu" class="icon-link" title="Email">✉️</a>
+                <a href="#" class="icon-link" title="LinkedIn">💼</a>
+                <a href="#" class="icon-link" title="GitHub">🔗</a>
             </div>
-        </div>
-    </section>
 
-    <section id="about" class="portfolio-section">
-        <div class="section-container">
-            <h2 class="section-title">About</h2>
-            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
-                <p>PhD candidate at the University of Wisconsin-Madison, specializing in Agricultural & Biosystems Engineering. My research focuses on developing data-driven solutions for precision livestock monitoring and agricultural optimization using advanced sensor technologies and machine learning.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" class="portfolio-section">
-        <div class="section-container">
-            <h2 class="section-title">Research Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <h3 class="project-title">Dairy Cow Heat Stress Analysis</h3>
-                    <p class="project-tech">R · Machine Learning · SQL</p>
-                    <p>Engineered a predictive model to identify heat stress events in livestock using random forest algorithms. Developed feature engineering techniques to process physiological data and reduce false positive alerts by 35%.</p>
-                    <p><strong>Duration:</strong> June 2024 – Present</p>
-                </div>
+            <div class="about-section">
+                <h2 class="section-heading">About me</h2>
                 
-                <div class="project-card">
-                    <h3 class="project-title">UWB Signal Optimization System</h3>
-                    <p class="project-tech">Python · Signal Processing</p>
-                    <p>Designed and analyzed a 16-tag/16-anchor Ultra-Wideband system layout to optimize sensor placement in agricultural settings. Visualized signal collision data to reduce interference patterns.</p>
-                    <p><strong>Duration:</strong> 2023</p>
+                <div class="about-tabs">
+                    <button class="about-tab-btn active" onclick="showAboutTab('summary')">Summary</button>
+                    <button class="about-tab-btn" onclick="showAboutTab('education')">Education</button>
                 </div>
-                
-                <div class="project-card">
-                    <h3 class="project-title">Precision Livestock Monitoring</h3>
-                    <p class="project-tech">R · ML Pipelines · IoT</p>
-                    <p>Comprehensive research focusing on livestock monitoring technologies, combining machine learning pipelines with advanced sensor integration for agricultural applications.</p>
-                    <p><strong>Duration:</strong> Jan 2021 – Present</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <section id="skills" class="portfolio-section">
-        <div class="section-container">
-            <h2 class="section-title">Technical Expertise</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Programming</h3>
-                    <p>R (Advanced), Python, SQL, C++, MATLAB</p>
+                <div class="about-content" id="summary-tab">
+                    <p>PhD candidate at the University of Wisconsin-Madison, specializing in Biological Systems Engineering with a minor in Mechanical Engineering. Passionate about developing data-driven solutions for precision livestock monitoring and agricultural optimization using advanced sensor technologies and machine learning. Experienced in full-stack research, sensor integration, and predictive modeling applications.</p>
                 </div>
-                <div class="skill-category">
-                    <h3>Engineering Tools</h3>
-                    <p>SolidWorks, AutoCAD, PhotoView 360, Simulink</p>
-                </div>
-                <div class="skill-category">
-                    <h3>Research Specialties</h3>
-                    <p>UWB Systems, Sensor Integration, Life Cycle Assessment</p>
-                </div>
-                <div class="skill-category">
-                    <h3>Data & Documentation</h3>
-                    <p>LaTeX, Microsoft Office, Academic Writing</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <section id="contact" class="portfolio-section">
-        <div class="section-container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-links">
-                <a href="mailto:panditharatn@wisc.edu" class="contact-link">
-                    📧 Email
+                <div class="about-content hidden" id="education-tab">
+                    <div class="education-summary">
+                        <p><strong>Ph.D. in Biological Systems Engineering</strong> (Minor in Mechanical Engineering)<br>
+                        University of Wisconsin-Madison | Jan 2023 – Dec 2025</p>
+                        
+                        <p><strong>Master of Science in Biological Systems Engineering</strong><br>
+                        University of Wisconsin-Madison | Jan 2021 – Dec 2023</p>
+                        
+                        <p><strong>Graduate Coursework in Computer Science</strong><br>
+                        University of Wisconsin-Whitewater | June 2020 – Dec 2021</p>
+                        
+                        <p><strong>Bachelor of Science in Biological Systems Engineering</strong><br>
+                        University of Wisconsin-Madison | Sep 2015 – May 2019</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn btn-download" onclick="downloadResume()">Download Resume</button>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="content-section">
+            <h2 class="section-heading">Experience Timeline</h2>
+            
+            <div class="timeline-tabs">
+                <button class="tab-btn active" onclick="showTab('work')">💼 Work Experience</button>
+                <button class="tab-btn" onclick="showTab('publications')">📄 Publications</button>
+                <button class="tab-btn" onclick="showTab('projects')">🚀 Projects</button>
+            </div>
+
+            <div class="timeline" id="work-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Graduate Research & Teaching Assistant</h3>
+                        <p class="company">University of Wisconsin-Madison</p>
+                        <p class="date">Jan 2021 – Dec 2025</p>
+                        <p class="location-text">Madison, WI</p>
+                        <ul>
+                            <li>Developed a real-time heat stress detection model using Random Forest and CNNs, integrating UWB tracking and accelerometer data to predict physiological stress.</li>
+                            <li>Designed and deployed a Positive-Pressure Plenum Ventilation (PPPV) system in a commercial barn, demonstrating stabilized core body temperatures during heat waves.</li>
+                            <li>Optimized dairy stall geometries using Computational Fluid Dynamics (CFD) to enhance airflow velocity in the animal-occupied zone, achieving a 20-30% improvement in convective cooling.</li>
+                            <li>Simulated complex mixing and freezing processes in scraped surface freezers using CFD; validated models via axial temperature and particle residence time.</li>
+                            <li>Served as Teaching Assistant for <em>Heat and Mass Transfer</em> and <em>Intro to CAD</em>; delivered lectures and managed office hours.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Undergraduate Student Assistant</h3>
+                        <p class="company">University of Wisconsin-Madison</p>
+                        <p class="date">Jan 2019 – May 2019</p>
+                        <p class="location-text">Madison, WI</p>
+                        <ul>
+                            <li>Assisted students with in-class assignments, troubleshooting technical problems during lab sessions, and graded the in-class assignments for <em>Measurements and Instrumentation.</em></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline hidden" id="publications-timeline">
+                <div class="publications-list">
+                    <div class="publication-item">
+                        <p class="pub-authors">Vu, H., Prabhune, O. C., Raskar, U., <strong>Panditharatne, D.</strong>, Chung, H., Choi, C., & Kim, Y. (2024).</p>
+                        <p class="pub-title">MmCows: A Multimodal Dataset for Dairy Cattle Monitoring</p>
+                        <p class="pub-venue"><em>Advances in Neural Information Processing Systems</em>, 37, 59451-59467.</p>
+                    </div>
+
+                    <div class="publication-item">
+                        <p class="pub-authors"><strong>Panditharatne, D.</strong>, Gallagher, L., Chung, H., Jung, S., Hartel, R., & Choi, C. Y. (2024).</p>
+                        <p class="pub-title">Application of computational fluid dynamics to improve scraped surface freezer operation for producing frozen desserts</p>
+                        <p class="pub-venue"><em>Journal of the ASABE</em>, 67(4), 865-878.</p>
+                    </div>
+
+                    <div class="publication-item">
+                        <p class="pub-authors">Chung, H., <strong>Panditharatne, D.</strong>, Nordlund, K. V., & Choi, C. (2023).</p>
+                        <p class="pub-title">Evaluation and Optimization of a Positive-Pressure Precision Ventilation System to Prevent Heat Stress for Dairy Cattle</p>
+                        <p class="pub-venue"><em>Design and Control of Dairy Housing Microclimate using Advanced Sensor Networks and Simulation Tools</em>, 86.</p>
+                    </div>
+
+                    <h4 class="manuscripts-heading">Manuscripts in Preparation</h4>
+
+                    <div class="publication-item manuscript">
+                        <p class="pub-authors"><strong>Panditharatne, D.</strong>, Vu, H., Chung, H., Choi, C. Y., & Kim, Y.</p>
+                        <p class="pub-title">Automated heat stress detection in dairy cows from multimodal behavior monitoring</p>
+                        <p class="pub-venue"><em>Manuscript in preparation</em></p>
+                    </div>
+
+                    <div class="publication-item manuscript">
+                        <p class="pub-authors">Jung, S., & <strong>Panditharatne, D.</strong></p>
+                        <p class="pub-title">Stall design to mitigate heat stress of dairy cattle in mechanically ventilated barns using computational fluid dynamics</p>
+                        <p class="pub-venue"><em>Manuscript in preparation</em></p>
+                    </div>
+
+                    <div class="publication-item manuscript">
+                        <p class="pub-authors"><strong>Panditharatne, D.</strong>, Karapitiya, S., Standiford, T., Ly, N., Choi, C., Akdeniz, N., Nordlund, K., & Cook, N.</p>
+                        <p class="pub-title">Assessment of dairy cow heat abatement with targeted cooling from a positive pressure plenum ventilation (PPPV) system</p>
+                        <p class="pub-venue"><em>Manuscript in preparation</em></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hidden" id="projects-timeline">
+                <div class="projects-grid-modern">
+                    <div class="project-card-modern">
+                        <h3>Multi-level Parallelism in FEM</h3>
+                        <p class="project-tech-modern">C++ · CUDA · OpenMP</p>
+                        <p class="project-location">UW-Madison</p>
+                        <ul>
+                            <li>Developed a high-performance Finite Element Analysis (FEA) solver using hybrid CPU-GPU parallelism.</li>
+                            <li>Implemented OpenMP for domain decomposition and a custom CUDA-based LU decomposition solver to accelerate global matrix assembly and solution.</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-card-modern">
+                        <h3>Object Removal & Image Alignment</h3>
+                        <p class="project-tech-modern">Python · OpenCV</p>
+                        <p class="project-location">UW-Madison</p>
+                        <ul>
+                            <li>Implemented background subtraction and median filtering to remove moving objects from static/dynamic camera feeds.</li>
+                            <li>Applied SIFT, RANSAC, and Lucas-Kanade optical flow algorithms for robust image stabilization and artifact removal.</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-card-modern">
+                        <h3>2D Transient Heat Conduction Solver</h3>
+                        <p class="project-tech-modern">C · MATLAB · Ansys</p>
+                        <p class="project-location">UW-Madison</p>
+                        <ul>
+                            <li>Implemented Forward and Backward Time Central Space (FTCS/BTCS) finite difference methods to solve the 2D transient heat conduction equation via a custom-built C solver.</li>
+                            <li>Benchmarked computational performance against commercial CFD software (Ansys) and MATLAB, demonstrating significant speedup and accuracy with the low-level C implementation.</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-card-modern">
+                        <h3>Cloud-Based Course Webpage</h3>
+                        <p class="project-tech-modern">GCP · Kubernetes · Docker · MongoDB</p>
+                        <p class="project-location">UW-Whitewater</p>
+                        <ul>
+                            <li>Architected a scalable course webpage on Google Cloud Platform (GCP) using containerized microservices.</li>
+                            <li>Implemented persistent data storage with MongoDB and orchestration via Kubernetes.</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-card-modern">
+                        <h3>Targeted Cooling for Dairy Cows (Capstone)</h3>
+                        <p class="project-tech-modern">CFD · SolidWorks</p>
+                        <p class="project-location">UW-Madison</p>
+                        <ul>
+                            <li>Spearheaded CFD simulations to determine optimal fan angles for targeted cooling of dairy cattle.</li>
+                            <li>Validated simulation models against experimental heat loss data collected from a negative-pressure wind tunnel.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="content-section">
+            <h2 class="section-heading">Technical Skills</h2>
+            
+            <div class="skills-categories">
+                <div class="skill-category-modern">
+                    <h3>Languages</h3>
+                    <p>R, Python, C++, LaTeX, MATLAB, Java</p>
+                </div>
+
+                <div class="skill-category-modern">
+                    <h3>HPC & Parallel Computing</h3>
+                    <p>CUDA, OpenMP, MPI</p>
+                </div>
+
+                <div class="skill-category-modern">
+                    <h3>Frameworks/Tools</h3>
+                    <p>Ansys, SolidWorks, Simulink</p>
+                </div>
+
+                <div class="skill-category-modern">
+                    <h3>Research Areas</h3>
+                    <p>AI & Machine Learning, Computational Fluid Dynamics (CFD), Life Cycle Assessment (LCA), UWB Systems</p>
+                </div>
+            </div>
+
+            <div class="interests-section">
+                <h3>Interests</h3>
+                <div class="interests-tags">
+                    <span class="interest-tag">Precision Agriculture</span>
+                    <span class="interest-tag">Data Science</span>
+                    <span class="interest-tag">CFD Simulation</span>
+                    <span class="interest-tag">Sensor Systems</span>
+                    <span class="interest-tag">High-Performance Computing</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="content-section">
+            <h2 class="section-heading">Get In Touch</h2>
+            <div class="contact-cards">
+                <a href="mailto:panditharatn@wisc.edu" class="contact-card">
+                    <span class="contact-icon">📧</span>
+                    <span>Email</span>
                 </a>
-                <a href="#" class="contact-link">
-                    💼 LinkedIn
+                <a href="#" class="contact-card">
+                    <span class="contact-icon">💼</span>
+                    <span>LinkedIn</span>
                 </a>
-                <a href="#" class="contact-link">
-                    🔗 GitHub
+                <a href="#" class="contact-card">
+                    <span class="contact-icon">🔗</span>
+                    <span>GitHub</span>
                 </a>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Resume Content (Hidden, for PDF generation) -->
     <div class="resume-content">
@@ -130,22 +279,37 @@
                     <span class="location-date">Madison, WI</span>
                 </div>
                 <div class="row">
-                    <span class="secondary-text">PhD in Agricultural & Biosystems Engineering</span>
-                    <span class="location-date">Expected Dec 2025</span>
+                    <span class="secondary-text">Ph.D. in Biological Systems Engineering (Minor in Mechanical Engineering)</span>
+                    <span class="location-date">Jan 2023 – Dec 2025</span>
+                </div>
+                <div class="row">
+                    <span class="secondary-text">Master of Science in Biological Systems Engineering</span>
+                    <span class="location-date">Jan 2021 – Dec 2023</span>
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="row">
+                    <span class="primary-text">University of Wisconsin-Whitewater</span>
+                    <span class="location-date">Whitewater, WI</span>
+                </div>
+                <div class="row">
+                    <span class="secondary-text">Graduate Coursework in Computer Science</span>
+                    <span class="location-date">June 2020 – Dec 2021</span>
                 </div>
                 <ul>
-                   <li><strong>Dissertation:</strong> [Insert Dissertation Title Here]</li>
+                   <li>Completed advanced coursework in Machine Learning and Cloud Computing.</li>
                 </ul>
             </div>
 
             <div class="entry">
                 <div class="row">
-                    <span class="primary-text">University Name</span>
-                    <span class="location-date">Location, State</span>
+                    <span class="primary-text">University of Wisconsin-Madison</span>
+                    <span class="location-date">Madison, WI</span>
                 </div>
                 <div class="row">
-                    <span class="secondary-text">Bachelor of Science in Engineering</span>
-                    <span class="location-date">May 2020</span>
+                    <span class="secondary-text">Bachelor of Science in Biological Systems Engineering</span>
+                    <span class="location-date">Sep 2015 – May 2019</span>
                 </div>
             </div>
         </section>
@@ -155,57 +319,17 @@
 
             <div class="entry">
                 <div class="row">
-                    <span class="primary-text">Graduate Research Assistant</span>
-                    <span class="location-date">Jan 2021 – Present</span>
+                    <span class="primary-text">Graduate Research & Teaching Assistant</span>
+                    <span class="location-date">Jan 2021 – Dec 2025</span>
                 </div>
                 <div class="row">
                     <span class="secondary-text">University of Wisconsin-Madison</span>
                     <span class="location-date">Madison, WI</span>
                 </div>
                 <ul>
-                    <li>Developed a heat alarm model for dairy cows using machine learning pipelines in R to process physiological data.</li>
-                    <li>Conducted feature engineering on large datasets to improve model accuracy and reduce false positive alerts.</li>
-                    <li>Designed and analyzed a 16-tag/16-anchor Ultra-Wideband (UWB) system layout to optimize sensor placement.</li>
-                </ul>
-            </div>
-
-            <div class="entry">
-                <div class="row">
-                    <span class="primary-text">Engineering Intern</span>
-                    <span class="location-date">May 2019 – Aug 2019</span>
-                </div>
-                <div class="row">
-                    <span class="secondary-text">Previous Company Name</span>
-                    <span class="location-date">City, State</span>
-                </div>
-                <ul>
-                    <li>Created custom material profiles in SolidWorks for specialized engineering components to ensure accurate stress testing.</li>
-                    <li>Collaborated with senior engineers to draft technical documentation and lifecycle assessment reports.</li>
-                </ul>
-            </div>
-        </section>
-
-        <section>
-            <h2>Projects</h2>
-            
-            <div class="entry">
-                <div class="row">
-                    <span><span class="primary-text">Dairy Cow Heat Stress Analysis</span> | <span class="secondary-text">R, Machine Learning, SQL</span></span>
-                    <span class="location-date">June 2024 – Present</span>
-                </div>
-                <ul>
-                    <li>Engineered a predictive model to identify heat stress events in livestock, utilizing random forest algorithms.</li>
-                    <li>Visualized complex physiological data trends to present findings to academic committees.</li>
-                </ul>
-            </div>
-
-            <div class="entry">
-                <div class="row">
-                    <span><span class="primary-text">UWB Signal Optimization</span> | <span class="secondary-text">Python, Signal Processing</span></span>
-                    <span class="location-date">2023</span>
-                </div>
-                <ul>
-                    <li>Visualized signal collision data for a multi-tag UWB system to reduce interference in agricultural settings.</li>
+                    <li>Developed a real-time heat stress detection model using Random Forest and CNNs.</li>
+                    <li>Designed and deployed a PPPV system in a commercial barn.</li>
+                    <li>Optimized dairy stall geometries using CFD, achieving 20-30% improvement in convective cooling.</li>
                 </ul>
             </div>
         </section>
@@ -213,10 +337,10 @@
         <section>
             <h2>Technical Skills</h2>
             <div class="skills-section">
-                <span class="skill-label">Languages:</span> R (Advanced), Python, SQL, C++, MATLAB<br>
-                <span class="skill-label">Engineering Software:</span> SolidWorks, AutoCAD, PhotoView 360, Simulink<br>
-                <span class="skill-label">Research Tools:</span> UWB Systems, Sensor Integration, Life Cycle Assessment (LCA)<br>
-                <span class="skill-label">Documentation:</span> LaTeX, Microsoft Office Suite, Academic Writing
+                <span class="skill-label">Languages:</span> R, Python, C++, LaTeX, MATLAB, Java<br>
+                <span class="skill-label">HPC & Parallel Computing:</span> CUDA, OpenMP, MPI<br>
+                <span class="skill-label">Frameworks/Tools:</span> Ansys, SolidWorks, Simulink<br>
+                <span class="skill-label">Research Areas:</span> AI & Machine Learning, CFD, LCA, UWB Systems
             </div>
         </section>
     </div>
