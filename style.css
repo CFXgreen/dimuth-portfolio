@@ -986,3 +986,189 @@
         }
     }
 }
+
+/* Smaller overall scale, hero fade, hobby section */
+@media screen {
+    html {
+        font-size: 14px;
+    }
+
+    body {
+        font-size: 1rem;
+    }
+
+    .container {
+        max-width: 940px;
+    }
+
+    /* Hero: smaller, and fades into the page below */
+    .hero {
+        border-bottom: none;
+    }
+
+    .hero-bg {
+        -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+        mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+    }
+
+    .hero-inner {
+        padding-top: 88px;
+        padding-bottom: 104px;
+    }
+
+    .eyebrow {
+        font-size: 1.1rem;
+    }
+
+    .hero-name {
+        font-size: clamp(1.9rem, 5.5vw, 3.2rem);
+        margin-top: 0.5rem;
+    }
+
+    .hero-sub {
+        font-size: 1.15rem;
+        margin-top: 1rem;
+    }
+
+    .hero-actions {
+        margin-top: 1.75rem;
+    }
+
+    .btn {
+        font-size: 0.9rem;
+        padding: 0.55rem 1rem;
+    }
+
+    /* Sections */
+    .section {
+        padding-top: 52px;
+    }
+
+    .section-title {
+        font-size: 1.45rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .section-title::after {
+        width: 40px;
+        height: 3px;
+        margin-top: 0.5rem;
+    }
+
+    .section-intro {
+        margin: -0.25rem 0 1.25rem;
+        color: var(--muted);
+    }
+
+    .about-text p {
+        font-size: 1rem;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr 240px;
+        column-gap: 2.5rem;
+    }
+
+    /* Cards */
+    .card {
+        padding: 1rem 1.1rem;
+    }
+
+    .card h3 {
+        font-size: 0.98rem;
+    }
+
+    .card p,
+    .card ul {
+        font-size: 0.9rem;
+    }
+
+    .card h3 .ic {
+        width: 26px;
+        height: 26px;
+        padding: 5px;
+    }
+
+    .card-placeholder {
+        border-style: dashed !important;
+        border-color: rgba(255, 255, 255, 0.14) !important;
+        background: transparent;
+        box-shadow: none !important;
+    }
+
+    .card-placeholder h3 {
+        color: var(--muted);
+    }
+
+    .card-placeholder p {
+        color: var(--faint) !important;
+    }
+
+    .card .tags {
+        margin-top: 0.7rem;
+    }
+
+    .tab {
+        font-size: 0.9rem;
+        padding: 0.4rem 0.8rem;
+    }
+
+    .stat {
+        padding: 0.85rem 1rem;
+    }
+
+    .cover {
+        height: 100px;
+    }
+
+    .cover-ic {
+        width: 38px;
+        height: 38px;
+    }
+
+    .project h3 {
+        font-size: 0.98rem;
+    }
+
+    .project-body > p {
+        font-size: 0.88rem;
+    }
+
+    .site-footer {
+        margin-top: 56px;
+    }
+
+    @media (max-width: 860px) {
+        .about-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .hero-inner {
+            padding-top: 56px;
+            padding-bottom: 72px;
+        }
+
+        .eyebrow {
+            font-size: 0.95rem;
+        }
+
+        .hero-sub {
+            font-size: 1rem;
+        }
+
+        .site-nav a {
+            font-size: 0.72rem;
+            padding: 0.3rem 0.22rem;
+        }
+
+        .headshot {
+            max-width: 160px;
+        }
+
+        .initials {
+            font-size: 2.2rem;
+        }
+    }
+}
