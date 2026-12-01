@@ -1181,3 +1181,65 @@
         box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
     }
 }
+
+/* Compact About: text + tiles fit beside the photo */
+@media screen {
+    .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 240px;
+        grid-template-areas: "main photo";
+        column-gap: 2.5rem;
+        align-items: stretch;
+    }
+
+    .about-main {
+        grid-area: main;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 1.25rem;
+    }
+
+    .about-text p {
+        margin-bottom: 0;
+    }
+
+    .about-lead {
+        font-size: 1.15rem !important;
+        font-weight: 600;
+        line-height: 1.5;
+        color: var(--strong);
+    }
+
+    .about-now {
+        margin-top: 0.6rem;
+        color: var(--muted);
+    }
+
+    .stat-grid {
+        grid-area: auto;
+        gap: 0.6rem;
+    }
+
+    .stat {
+        padding: 0.75rem 0.9rem;
+    }
+
+    .stat-value {
+        font-size: 0.95rem;
+        line-height: 1.4;
+    }
+
+    .headshot {
+        grid-area: photo;
+        align-self: start;
+    }
+
+    @media (max-width: 860px) {
+        .about-grid {
+            grid-template-columns: 1fr;
+            grid-template-areas: "photo" "main";
+            row-gap: 1.5rem;
+        }
+    }
+}
