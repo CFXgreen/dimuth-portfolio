@@ -1,5 +1,5 @@
 /* Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap');
 
 /* PDF Resume Styles - Hidden by default, shown only when printing/generating PDF */
 @media print, .pdf-view {
@@ -127,16 +127,22 @@
         --pink-bg: #faf1f5;   --pink-fg: #a64472;
         --red-bg: #fdebec;    --red-fg: #b4433b;
 
-        /* hero blobs */
-        --blob1: #c9e4f2;
-        --blob2: #f6d5c8;
-        --blob3: #dcd3f0;
-        --blob4: #d3ead6;
+        /* greens */
+        --green: #16a34a;
+        --green-strong: #15803d;
+        --green-soft: #f0fdf4;
+        --green-line: #bbf7d0;
+
+        /* hero blobs: field greens, wheat, sky */
+        --blob1: #bbf7d0;
+        --blob2: #fde68a;
+        --blob3: #d9f99d;
+        --blob4: #bae6fd;
 
         /* name gradient */
-        --name1: #2c6e94;
-        --name2: #7650a3;
-        --name3: #b35c1f;
+        --name1: #15803d;
+        --name2: #0d9488;
+        --name3: #65a30d;
     }
 
     @media (prefers-color-scheme: dark) {
@@ -162,14 +168,19 @@
             --pink-bg: #382630;   --pink-fg: #e9a8c8;
             --red-bg: #3c2525;    --red-fg: #f0a39c;
 
-            --blob1: #1d3a4a;
-            --blob2: #4a2e28;
-            --blob3: #34294f;
-            --blob4: #20402a;
+            --green: #22c55e;
+            --green-strong: #16a34a;
+            --green-soft: #142a1c;
+            --green-line: #23573a;
 
-            --name1: #8fc6e6;
-            --name2: #c9b1e6;
-            --name3: #f0b582;
+            --blob1: #14532d;
+            --blob2: #4a3b12;
+            --blob3: #365314;
+            --blob4: #0c3a52;
+
+            --name1: #4ade80;
+            --name2: #2dd4bf;
+            --name3: #a3e635;
         }
     }
 
@@ -185,8 +196,8 @@
     }
 
     body {
-        font-family: 'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
-        font-size: 16px;
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 15px;
         line-height: 1.6;
         color: var(--text);
         background: var(--bg);
@@ -774,5 +785,193 @@
             grid-template-columns: 1fr;
             gap: 0.4rem;
         }
+    }
+}
+
+/* ===== Agricultural green accents ===== */
+@media screen {
+    .eyebrow {
+        font-size: 1.3rem;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        color: var(--green-strong);
+    }
+
+    .hero {
+        border-bottom-color: var(--green-line);
+    }
+
+    .hero-name {
+        font-size: clamp(2rem, 6vw, 3.75rem);
+        letter-spacing: -0.03em;
+    }
+
+    .btn-solid {
+        background: var(--green-strong);
+        border-color: var(--green-strong);
+        color: #ffffff;
+    }
+
+    .btn-solid:hover {
+        background: var(--green);
+        border-color: var(--green);
+    }
+
+    .btn-ghost {
+        border: 1.5px solid var(--green-line);
+    }
+
+    .btn-ghost:hover {
+        border-color: var(--green);
+    }
+
+    .site-nav a:hover,
+    .site-nav a.active {
+        color: var(--green-strong);
+        background: var(--green-soft);
+    }
+
+    .section-title::after {
+        content: '';
+        display: block;
+        width: 48px;
+        height: 4px;
+        margin-top: 0.6rem;
+        border-radius: 2px;
+        background: linear-gradient(90deg, var(--green), #84cc16);
+    }
+
+    .card,
+    .stat,
+    .project {
+        border: 1.5px solid var(--green-line);
+    }
+
+    .card:hover,
+    .project:hover {
+        border-color: var(--green);
+    }
+
+    .stat {
+        border-left: 4px solid var(--green);
+    }
+
+    .card h3 .ic,
+    .about-loc .ic {
+        color: var(--green);
+    }
+
+    .tab.active {
+        color: var(--green-strong);
+        background: var(--green-soft);
+        box-shadow: inset 0 0 0 1.5px var(--green-line);
+    }
+
+    .tab:hover {
+        color: var(--green-strong);
+    }
+
+    .pub-list,
+    .pub {
+        border-color: var(--green-line);
+    }
+
+    .pub-title {
+        font-weight: 600;
+    }
+
+    .pub-meta {
+        font-size: 0.85rem;
+    }
+
+    /* About: text + stats on the left, headshot on the right */
+    .about-grid {
+        grid-template-columns: 1fr 280px;
+        grid-template-areas:
+            "text photo"
+            "stats photo";
+        column-gap: 3rem;
+        row-gap: 1.5rem;
+    }
+
+    .about-text { grid-area: text; }
+    .stat-grid  { grid-area: stats; }
+    .headshot   { grid-area: photo; }
+
+    .headshot img,
+    .headshot-placeholder {
+        display: block;
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        border-radius: 14px;
+        border: 2px solid var(--green);
+        object-fit: cover;
+        box-shadow: 8px 8px 0 var(--green-line);
+    }
+
+    .headshot-placeholder {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        background:
+            repeating-linear-gradient(135deg, transparent 0 14px, color-mix(in srgb, var(--green-line) 45%, transparent) 14px 15px),
+            var(--green-soft);
+        border-style: dashed;
+    }
+
+    .initials {
+        font-size: 3rem;
+        font-weight: 800;
+        color: var(--green-strong);
+        letter-spacing: 0.05em;
+    }
+
+    .ph-note {
+        font-size: 0.78rem;
+        color: var(--muted);
+    }
+
+    @media (max-width: 860px) {
+        .about-grid {
+            grid-template-columns: 1fr;
+            grid-template-areas:
+                "photo"
+                "text"
+                "stats";
+        }
+
+        .headshot {
+            max-width: 220px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .eyebrow {
+            font-size: 1rem;
+        }
+
+        .site-nav a {
+            font-size: 0.72rem;
+            padding: 0.3rem 0.3rem;
+        }
+    }
+}
+
+/* Project covers in field / earth tones */
+@media screen {
+    .c-sage  { background: linear-gradient(135deg, #dcfce7, #ecfccb); color: #15803d; }
+    .c-wheat { background: linear-gradient(135deg, #fef3c7, #ecfccb); color: #a16207; }
+    .c-soil  { background: linear-gradient(135deg, #f5ebe0, #fef3c7); color: #92400e; }
+    .c-sky   { background: linear-gradient(135deg, #e0f2fe, #dcfce7); color: #0369a1; }
+    .c-green { background: linear-gradient(135deg, #bbf7d0, #d9f99d); color: #166534; }
+
+    @media (prefers-color-scheme: dark) {
+        .c-sage  { background: linear-gradient(135deg, #14532d, #1a2e05); color: #86efac; }
+        .c-wheat { background: linear-gradient(135deg, #422006, #1a2e05); color: #fcd34d; }
+        .c-soil  { background: linear-gradient(135deg, #3b2513, #422006); color: #fdba74; }
+        .c-sky   { background: linear-gradient(135deg, #0c4a6e, #14532d); color: #7dd3fc; }
+        .c-green { background: linear-gradient(135deg, #166534, #365314); color: #bbf7d0; }
     }
 }
