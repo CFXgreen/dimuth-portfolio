@@ -148,9 +148,9 @@
     @media screen /* always dark */ {
         :root {
             --bg: #191919;
-            --text: #d4d4d1;
-            --strong: #f1f1ef;
-            --muted: #9b9a97;
+            --text: #ecece9;
+            --strong: #ffffff;
+            --muted: #b4b3af;
             --faint: #6f6e69;
             --line: #2f2f2f;
             --card: #202020;
@@ -797,9 +797,6 @@
         color: var(--green-strong);
     }
 
-    .hero {
-        border-bottom-color: var(--green-line);
-    }
 
     .hero-name {
         font-size: clamp(2rem, 6vw, 3.75rem);
@@ -817,19 +814,10 @@
         border-color: var(--green);
     }
 
-    .btn-ghost {
-        border: 1.5px solid var(--green-line);
-    }
-
     .btn-ghost:hover {
-        border-color: var(--green);
+        border-color: var(--muted);
     }
 
-    .site-nav a:hover,
-    .site-nav a.active {
-        color: var(--green-strong);
-        background: var(--green-soft);
-    }
 
     .section-title::after {
         content: '';
@@ -841,15 +829,6 @@
         background: linear-gradient(90deg, var(--green), #84cc16);
     }
 
-    .card,
-    .project {
-        border: 1.5px solid var(--green-line);
-    }
-
-    .card:hover,
-    .project:hover {
-        border-color: var(--green);
-    }
 
     .about-loc .ic {
         color: var(--green);
@@ -866,19 +845,7 @@
         stroke-width: 1.8;
     }
 
-    .tab.active {
-        color: var(--green-strong);
-        background: var(--green-soft);
-    }
 
-    .tab:hover {
-        color: var(--green-strong);
-    }
-
-    .pub-list,
-    .pub {
-        border-color: var(--green-line);
-    }
 
     .pub-title {
         font-weight: 600;
@@ -908,9 +875,8 @@
         width: 100%;
         aspect-ratio: 4 / 5;
         border-radius: 14px;
-        border: 2px solid var(--green);
+        border: 1.5px solid var(--line);
         object-fit: cover;
-        box-shadow: 8px 8px 0 var(--green-line);
     }
 
     .headshot-placeholder {
