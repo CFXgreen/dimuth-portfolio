@@ -1,3 +1,16 @@
+// "Me in a nutshell" tabs
+const tabs = document.querySelectorAll('.tab');
+tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+        tabs.forEach(t => {
+            const selected = t === tab;
+            t.classList.toggle('active', selected);
+            t.setAttribute('aria-selected', selected);
+            document.getElementById(t.getAttribute('aria-controls')).hidden = !selected;
+        });
+    });
+});
+
 // Highlight the menu link for the section currently on screen
 const navLinks = document.querySelectorAll('.site-nav a');
 const sections = document.querySelectorAll('main section[id]');
@@ -16,7 +29,7 @@ if ('IntersectionObserver' in window) {
     sections.forEach(section => observer.observe(section));
 }
 
-// "Download résumé": opens the print dialog with the résumé layout (save as PDF)
+// "Download CV": opens the print dialog with the résumé layout (save as PDF)
 function downloadResume() {
     window.print();
 }

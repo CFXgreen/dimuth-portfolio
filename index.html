@@ -12,175 +12,238 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Icon set (monotone line icons) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></symbol>
+            <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+            <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/></symbol>
+            <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h7"/></symbol>
+            <symbol id="i-brain" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><path d="m7.5 7.5 3 3M16.5 7.5l-3 3M7.5 16.5l3-3M16.5 16.5l-3-3"/></symbol>
+            <symbol id="i-grad" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/></symbol>
+            <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+            <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+            <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+            <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+            <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12M6 11l6 6 6-6M4 20h16"/></symbol>
+            <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2.5 2.5 0 0 1 5 0v4M12 10v7"/></symbol>
+            <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+        </defs>
+    </svg>
+
     <header class="site-header">
         <div class="container header-inner">
-            <a href="#top" class="brand">DP</a>
+            <a href="#top" class="brand">Dimuth Panditharatne</a>
             <nav class="site-nav" aria-label="Sections">
-                <a href="#experience">Experience</a>
-                <a href="#publications">Publications</a>
+                <a href="#about">About</a>
+                <a href="#nutshell">Nutshell</a>
                 <a href="#projects">Projects</a>
-                <a href="#education">Education</a>
-                <a href="#skills">Skills</a>
+                <a href="#publications">Publications</a>
+                <a href="#contact">Contact</a>
             </nav>
         </div>
     </header>
 
-    <main class="main-content container" id="top">
-        <!-- Intro -->
-        <section class="intro">
-            <h1 class="name">Dimuth Panditharatne</h1>
-            <p class="role">Postdoctoral Researcher · University of Wisconsin-Madison</p>
-            <p class="bio">I build data-driven solutions for precision livestock monitoring and agricultural optimization, combining sensor systems, computational fluid dynamics and machine learning. Ph.D. in Biological Systems Engineering (minor in Mechanical Engineering), UW-Madison.</p>
-            <div class="intro-actions">
-                <a href="mailto:panditharatn@wisc.edu" class="icon-link" aria-label="Email"><svg viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
-                <a href="https://www.linkedin.com/in/dimuth-panditharatne/" class="icon-link" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" ><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
-                <a href="https://github.com/CFXgreen" class="icon-link" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" ><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3"/></svg></a>
-                <span class="location"><svg viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Madison, WI</span>
-                <button class="btn-resume" type="button" onclick="downloadResume()">Download résumé</button>
+    <main class="main-content" id="top">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-bg" aria-hidden="true">
+                <span class="blob b1"></span>
+                <span class="blob b2"></span>
+                <span class="blob b3"></span>
+                <span class="blob b4"></span>
+            </div>
+            <div class="container hero-inner">
+                <p class="eyebrow"><span class="nowrap">Biological Systems Engineering</span> · <span class="nowrap">UW-Madison</span></p>
+                <h1 class="hero-name">Dimuth Panditharatne</h1>
+                <p class="hero-sub">Postdoctoral researcher building data-driven tools for precision livestock farming, with sensors, computational fluid dynamics and machine learning.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-solid">View projects <svg class="ic"><use href="#i-arrow"/></svg></a>
+                    <button type="button" class="btn btn-ghost" onclick="downloadResume()">Download CV <svg class="ic"><use href="#i-download"/></svg></button>
+                </div>
             </div>
         </section>
 
-        <!-- Experience -->
-        <section id="experience" class="section">
-            <h2 class="section-title">Experience</h2>
-
-            <article class="entry">
-                <h3>Postdoctoral Researcher</h3>
-                <p class="org">University of Wisconsin-Madison</p>
-                <p class="meta">Apr 2026 – Present · Madison, WI</p>
-            </article>
-
-            <article class="entry">
-                <h3>Graduate Research &amp; Teaching Assistant</h3>
-                <p class="org">University of Wisconsin-Madison</p>
-                <p class="meta">Jan 2021 – Jan 2026 · Madison, WI</p>
-                <ul>
-                    <li>Developed a real-time heat stress detection model using Random Forest and CNNs, integrating UWB tracking and accelerometer data to predict physiological stress.</li>
-                    <li>Designed and deployed a Positive-Pressure Plenum Ventilation (PPPV) system in a commercial barn, demonstrating stabilized core body temperatures during heat waves.</li>
-                    <li>Optimized dairy stall geometries using Computational Fluid Dynamics (CFD) to enhance airflow velocity in the animal-occupied zone, achieving a 20-30% improvement in convective cooling.</li>
-                    <li>Simulated complex mixing and freezing processes in scraped surface freezers using CFD; validated models via axial temperature and particle residence time.</li>
-                    <li>Served as Teaching Assistant for <em>Heat and Mass Transfer</em> and <em>Intro to CAD</em>; delivered lectures and managed office hours.</li>
-                </ul>
-            </article>
-
-            <article class="entry">
-                <h3>Undergraduate Student Assistant</h3>
-                <p class="org">University of Wisconsin-Madison</p>
-                <p class="meta">Jan 2019 – May 2019 · Madison, WI</p>
-                <ul>
-                    <li>Assisted students with in-class assignments, troubleshooting technical problems during lab sessions, and graded the in-class assignments for <em>Measurements and Instrumentation</em>.</li>
-                </ul>
-            </article>
+        <!-- About -->
+        <section id="about" class="section container">
+            <h2 class="section-title">About me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I'm a postdoctoral researcher at the University of Wisconsin-Madison, with a Ph.D. in Biological Systems Engineering and a minor in Mechanical Engineering.</p>
+                    <p>I'm passionate about developing data-driven solutions for precision livestock monitoring and agricultural optimization using advanced sensor technologies and machine learning, and I'm experienced in full-stack research, sensor integration and predictive modeling.</p>
+                    <p class="about-loc"><svg class="ic"><use href="#i-pin"/></svg> Madison, WI</p>
+                </div>
+                <div class="stat-grid">
+                    <div class="stat"><p class="stat-label">Education</p><p class="stat-value">Ph.D., UW-Madison</p></div>
+                    <div class="stat"><p class="stat-label">Research</p><p class="stat-value">5+ years</p></div>
+                    <div class="stat"><p class="stat-label">Publications</p><p class="stat-value">3 <span class="stat-note">+ 3 in prep</span></p></div>
+                    <div class="stat"><p class="stat-label">Projects</p><p class="stat-value">CFD · ML · HPC</p></div>
+                </div>
+            </div>
         </section>
 
-        <!-- Publications -->
-        <section id="publications" class="section">
-            <h2 class="section-title">Publications</h2>
+        <!-- Me in a nutshell -->
+        <section id="nutshell" class="section container">
+            <h2 class="section-title">Me in a nutshell</h2>
+            <div class="tabs" role="tablist" aria-label="Me in a nutshell">
+                <button class="tab active" role="tab" aria-selected="true" aria-controls="tab-skills" id="t-skills">Skills</button>
+                <button class="tab" role="tab" aria-selected="false" aria-controls="tab-experience" id="t-experience">Experience</button>
+                <button class="tab" role="tab" aria-selected="false" aria-controls="tab-education" id="t-education">Education</button>
+            </div>
 
-            <article class="pub">
-                <p class="pub-title">MmCows: A Multimodal Dataset for Dairy Cattle Monitoring</p>
-                <p class="pub-authors">Vu, H., Prabhune, O. C., Raskar, U., <strong>Panditharatne, D.</strong>, Chung, H., Choi, C., &amp; Kim, Y. (2024)</p>
-                <p class="pub-venue"><em>Advances in Neural Information Processing Systems</em>, 37, 59451-59467.</p>
-            </article>
+            <div class="tab-panel" id="tab-skills" role="tabpanel" aria-labelledby="t-skills">
+                <div class="card-grid">
+                    <div class="card"><h3><svg class="ic"><use href="#i-code"/></svg> Programming languages</h3><p>R, Python, C++, MATLAB, Java, LaTeX</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-cpu"/></svg> HPC &amp; parallel computing</h3><p>CUDA, OpenMP, MPI</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-cube"/></svg> Simulation &amp; CAD</h3><p>Ansys, SolidWorks, Simulink</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-brain"/></svg> AI &amp; machine learning</h3><p>Random Forest, CNNs, predictive modeling</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-wind"/></svg> Computational fluid dynamics</h3><p>Airflow, heat &amp; mass transfer, ventilation design</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-file"/></svg> Other research areas</h3><p>Life Cycle Assessment, UWB sensor systems</p></div>
+                </div>
+            </div>
 
-            <article class="pub">
-                <p class="pub-title">Application of computational fluid dynamics to improve scraped surface freezer operation for producing frozen desserts</p>
-                <p class="pub-authors"><strong>Panditharatne, D.</strong>, Gallagher, L., Chung, H., Jung, S., Hartel, R., &amp; Choi, C. Y. (2024)</p>
-                <p class="pub-venue"><em>Journal of the ASABE</em>, 67(4), 865-878.</p>
-            </article>
+            <div class="tab-panel" id="tab-experience" role="tabpanel" aria-labelledby="t-experience" hidden>
+                <div class="card-list">
+                    <div class="card">
+                        <div class="card-head"><h3><svg class="ic"><use href="#i-brief"/></svg> Postdoctoral Researcher</h3><span class="date">Apr 2026 – Present</span></div>
+                        <p class="card-sub">University of Wisconsin-Madison · Madison, WI</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-head"><h3><svg class="ic"><use href="#i-brief"/></svg> Graduate Research &amp; Teaching Assistant</h3><span class="date">Jan 2021 – Jan 2026</span></div>
+                        <p class="card-sub">University of Wisconsin-Madison · Madison, WI</p>
+                        <ul>
+                            <li>Developed a real-time heat stress detection model using Random Forest and CNNs, integrating UWB tracking and accelerometer data to predict physiological stress.</li>
+                            <li>Designed and deployed a Positive-Pressure Plenum Ventilation (PPPV) system in a commercial barn, demonstrating stabilized core body temperatures during heat waves.</li>
+                            <li>Optimized dairy stall geometries using Computational Fluid Dynamics (CFD) to enhance airflow velocity in the animal-occupied zone, achieving a 20-30% improvement in convective cooling.</li>
+                            <li>Simulated complex mixing and freezing processes in scraped surface freezers using CFD; validated models via axial temperature and particle residence time.</li>
+                            <li>Served as Teaching Assistant for <em>Heat and Mass Transfer</em> and <em>Intro to CAD</em>; delivered lectures and managed office hours.</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <div class="card-head"><h3><svg class="ic"><use href="#i-brief"/></svg> Undergraduate Student Assistant</h3><span class="date">Jan 2019 – May 2019</span></div>
+                        <p class="card-sub">University of Wisconsin-Madison · Madison, WI</p>
+                        <ul>
+                            <li>Assisted students with in-class assignments, troubleshooting technical problems during lab sessions, and graded the in-class assignments for <em>Measurements and Instrumentation</em>.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
 
-            <article class="pub">
-                <p class="pub-title">Evaluation and Optimization of a Positive-Pressure Precision Ventilation System to Prevent Heat Stress for Dairy Cattle</p>
-                <p class="pub-authors">Chung, H., <strong>Panditharatne, D.</strong>, Nordlund, K. V., &amp; Choi, C. (2023)</p>
-                <p class="pub-venue"><em>Design and Control of Dairy Housing Microclimate using Advanced Sensor Networks and Simulation Tools</em>, 86.</p>
-            </article>
-
-            <h3 class="subsection-title">In preparation</h3>
-
-            <article class="pub">
-                <p class="pub-title">Automated heat stress detection in dairy cows from multimodal behavior monitoring</p>
-                <p class="pub-authors"><strong>Panditharatne, D.</strong>, Vu, H., Chung, H., Choi, C. Y., &amp; Kim, Y.</p>
-            </article>
-
-            <article class="pub">
-                <p class="pub-title">Stall design to mitigate heat stress of dairy cattle in mechanically ventilated barns using computational fluid dynamics</p>
-                <p class="pub-authors">Jung, S., &amp; <strong>Panditharatne, D.</strong></p>
-            </article>
-
-            <article class="pub">
-                <p class="pub-title">Assessment of dairy cow heat abatement with targeted cooling from a positive pressure plenum ventilation (PPPV) system</p>
-                <p class="pub-authors"><strong>Panditharatne, D.</strong>, Karapitiya, S., Standiford, T., Ly, N., Choi, C., Akdeniz, N., Nordlund, K., &amp; Cook, N.</p>
-            </article>
+            <div class="tab-panel" id="tab-education" role="tabpanel" aria-labelledby="t-education" hidden>
+                <div class="card-grid two">
+                    <div class="card"><h3><svg class="ic"><use href="#i-grad"/></svg> Ph.D., Biological Systems Engineering</h3><p>Minor in Mechanical Engineering</p><p class="card-sub">UW-Madison · Jan 2023 – May 2026</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-grad"/></svg> M.S., Biological Systems Engineering</h3><p class="card-sub">UW-Madison · Jan 2021 – Dec 2023</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-grad"/></svg> Graduate Coursework, Computer Science</h3><p>Machine Learning and Cloud Computing</p><p class="card-sub">UW-Whitewater · Jun 2020 – Dec 2021</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-grad"/></svg> B.S., Biological Systems Engineering</h3><p class="card-sub">UW-Madison · Sep 2015 – May 2019</p></div>
+                </div>
+            </div>
         </section>
 
         <!-- Projects -->
-        <section id="projects" class="section">
+        <section id="projects" class="section container">
             <h2 class="section-title">Projects</h2>
-
             <div class="project-grid">
                 <article class="project">
-                    <h3>Multi-level Parallelism in FEM</h3>
-                    <p class="tags">C++ · CUDA · OpenMP</p>
-                    <p>High-performance finite element solver using hybrid CPU-GPU parallelism: OpenMP domain decomposition and a custom CUDA LU solver to accelerate global matrix assembly and solution.</p>
+                    <div class="cover c-blue" aria-hidden="true"><svg class="cover-ic"><use href="#i-cpu"/></svg></div>
+                    <div class="project-body">
+                        <h3>Multi-level Parallelism in FEM</h3>
+                        <p>High-performance finite element solver using hybrid CPU-GPU parallelism: OpenMP domain decomposition and a custom CUDA LU solver.</p>
+                        <div class="tags"><span class="tag t-blue">C++</span><span class="tag t-purple">CUDA</span><span class="tag t-gray">OpenMP</span></div>
+                    </div>
                 </article>
-
                 <article class="project">
-                    <h3>Object Removal &amp; Image Alignment</h3>
-                    <p class="tags">Python · OpenCV</p>
-                    <p>Background subtraction and median filtering to remove moving objects from camera feeds, with SIFT, RANSAC and Lucas-Kanade optical flow for image stabilization.</p>
+                    <div class="cover c-pink" aria-hidden="true"><svg class="cover-ic"><use href="#i-brain"/></svg></div>
+                    <div class="project-body">
+                        <h3>Object Removal &amp; Image Alignment</h3>
+                        <p>Removes moving objects from camera feeds with background subtraction and median filtering; stabilizes images with SIFT, RANSAC and optical flow.</p>
+                        <div class="tags"><span class="tag t-yellow">Python</span><span class="tag t-pink">OpenCV</span></div>
+                    </div>
                 </article>
-
                 <article class="project">
-                    <h3>2D Transient Heat Conduction Solver</h3>
-                    <p class="tags">C · MATLAB · Ansys</p>
-                    <p>FTCS/BTCS finite difference solver written in C, benchmarked against Ansys and MATLAB for speed and accuracy.</p>
+                    <div class="cover c-orange" aria-hidden="true"><svg class="cover-ic"><use href="#i-code"/></svg></div>
+                    <div class="project-body">
+                        <h3>2D Transient Heat Conduction Solver</h3>
+                        <p>FTCS/BTCS finite difference solver written in C, benchmarked against Ansys and MATLAB for speed and accuracy.</p>
+                        <div class="tags"><span class="tag t-gray">C</span><span class="tag t-orange">MATLAB</span><span class="tag t-red">Ansys</span></div>
+                    </div>
                 </article>
-
                 <article class="project">
-                    <h3>Cloud-Based Course Webpage</h3>
-                    <p class="tags">GCP · Kubernetes · Docker · MongoDB</p>
-                    <p>Scalable course webpage on Google Cloud built from containerized microservices, with MongoDB storage and Kubernetes orchestration.</p>
+                    <div class="cover c-purple" aria-hidden="true"><svg class="cover-ic"><use href="#i-cube"/></svg></div>
+                    <div class="project-body">
+                        <h3>Cloud-Based Course Webpage</h3>
+                        <p>Scalable course webpage on Google Cloud built from containerized microservices, with MongoDB storage and Kubernetes orchestration.</p>
+                        <div class="tags"><span class="tag t-blue">GCP</span><span class="tag t-purple">Kubernetes</span><span class="tag t-gray">Docker</span><span class="tag t-green">MongoDB</span></div>
+                    </div>
                 </article>
-
                 <article class="project">
-                    <h3>Targeted Cooling for Dairy Cows</h3>
-                    <p class="tags">CFD · SolidWorks · Capstone</p>
-                    <p>CFD simulations to find optimal fan angles for targeted cooling, validated against heat loss data from a negative-pressure wind tunnel.</p>
+                    <div class="cover c-green" aria-hidden="true"><svg class="cover-ic"><use href="#i-wind"/></svg></div>
+                    <div class="project-body">
+                        <h3>Targeted Cooling for Dairy Cows</h3>
+                        <p>Capstone project: CFD simulations to find optimal fan angles for targeted cooling, validated against wind-tunnel heat loss data.</p>
+                        <div class="tags"><span class="tag t-green">CFD</span><span class="tag t-brown">SolidWorks</span><span class="tag t-gray">Capstone</span></div>
+                    </div>
                 </article>
             </div>
         </section>
 
-        <!-- Education -->
-        <section id="education" class="section">
-            <h2 class="section-title">Education</h2>
-
-            <article class="entry compact">
-                <h3>Ph.D., Biological Systems Engineering <span class="muted">(Minor: Mechanical Engineering)</span></h3>
-                <p class="meta">University of Wisconsin-Madison · Jan 2023 – May 2026</p>
-            </article>
-            <article class="entry compact">
-                <h3>M.S., Biological Systems Engineering</h3>
-                <p class="meta">University of Wisconsin-Madison · Jan 2021 – Dec 2023</p>
-            </article>
-            <article class="entry compact">
-                <h3>Graduate Coursework, Computer Science</h3>
-                <p class="meta">University of Wisconsin-Whitewater · Jun 2020 – Dec 2021</p>
-            </article>
-            <article class="entry compact">
-                <h3>B.S., Biological Systems Engineering</h3>
-                <p class="meta">University of Wisconsin-Madison · Sep 2015 – May 2019</p>
-            </article>
+        <!-- Publications -->
+        <section id="publications" class="section container">
+            <h2 class="section-title">Publications</h2>
+            <div class="pub-list">
+                <article class="pub">
+                    <span class="tag t-blue">2024</span>
+                    <div>
+                        <p class="pub-title">MmCows: A Multimodal Dataset for Dairy Cattle Monitoring</p>
+                        <p class="pub-meta">Vu, H., Prabhune, O. C., Raskar, U., <strong>Panditharatne, D.</strong>, Chung, H., Choi, C., &amp; Kim, Y. · <em>Advances in Neural Information Processing Systems</em>, 37, 59451-59467.</p>
+                    </div>
+                </article>
+                <article class="pub">
+                    <span class="tag t-blue">2024</span>
+                    <div>
+                        <p class="pub-title">Application of computational fluid dynamics to improve scraped surface freezer operation for producing frozen desserts</p>
+                        <p class="pub-meta"><strong>Panditharatne, D.</strong>, Gallagher, L., Chung, H., Jung, S., Hartel, R., &amp; Choi, C. Y. · <em>Journal of the ASABE</em>, 67(4), 865-878.</p>
+                    </div>
+                </article>
+                <article class="pub">
+                    <span class="tag t-blue">2023</span>
+                    <div>
+                        <p class="pub-title">Evaluation and Optimization of a Positive-Pressure Precision Ventilation System to Prevent Heat Stress for Dairy Cattle</p>
+                        <p class="pub-meta">Chung, H., <strong>Panditharatne, D.</strong>, Nordlund, K. V., &amp; Choi, C. · <em>Design and Control of Dairy Housing Microclimate using Advanced Sensor Networks and Simulation Tools</em>, 86.</p>
+                    </div>
+                </article>
+                <article class="pub">
+                    <span class="tag t-gray">In prep</span>
+                    <div>
+                        <p class="pub-title">Automated heat stress detection in dairy cows from multimodal behavior monitoring</p>
+                        <p class="pub-meta"><strong>Panditharatne, D.</strong>, Vu, H., Chung, H., Choi, C. Y., &amp; Kim, Y.</p>
+                    </div>
+                </article>
+                <article class="pub">
+                    <span class="tag t-gray">In prep</span>
+                    <div>
+                        <p class="pub-title">Stall design to mitigate heat stress of dairy cattle in mechanically ventilated barns using computational fluid dynamics</p>
+                        <p class="pub-meta">Jung, S., &amp; <strong>Panditharatne, D.</strong></p>
+                    </div>
+                </article>
+                <article class="pub">
+                    <span class="tag t-gray">In prep</span>
+                    <div>
+                        <p class="pub-title">Assessment of dairy cow heat abatement with targeted cooling from a positive pressure plenum ventilation (PPPV) system</p>
+                        <p class="pub-meta"><strong>Panditharatne, D.</strong>, Karapitiya, S., Standiford, T., Ly, N., Choi, C., Akdeniz, N., Nordlund, K., &amp; Cook, N.</p>
+                    </div>
+                </article>
+            </div>
         </section>
 
-        <!-- Skills -->
-        <section id="skills" class="section">
-            <h2 class="section-title">Skills</h2>
-            <dl class="skills">
-                <dt>Languages</dt><dd>R, Python, C++, LaTeX, MATLAB, Java</dd>
-                <dt>HPC</dt><dd>CUDA, OpenMP, MPI</dd>
-                <dt>Tools</dt><dd>Ansys, SolidWorks, Simulink</dd>
-                <dt>Research</dt><dd>AI &amp; Machine Learning, Computational Fluid Dynamics, Life Cycle Assessment, UWB Systems</dd>
-            </dl>
+        <!-- Contact -->
+        <section id="contact" class="section container">
+            <h2 class="section-title">Let's get in touch</h2>
+            <div class="card-grid">
+                <a class="card card-link" href="mailto:panditharatn@wisc.edu"><h3><svg class="ic"><use href="#i-mail"/></svg> Email</h3><p>panditharatn@wisc.edu</p></a>
+                <a class="card card-link" href="https://www.linkedin.com/in/dimuth-panditharatne/" target="_blank" rel="noopener"><h3><svg class="ic"><use href="#i-linkedin"/></svg> LinkedIn</h3><p>dimuth-panditharatne</p></a>
+                <a class="card card-link" href="https://github.com/CFXgreen" target="_blank" rel="noopener"><h3><svg class="ic"><use href="#i-github"/></svg> GitHub</h3><p>CFXgreen</p></a>
+            </div>
         </section>
     </main>
 
