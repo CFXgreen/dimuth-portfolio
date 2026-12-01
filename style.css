@@ -1302,3 +1302,39 @@
         font-size: 1.75rem;
     }
 }
+
+/* Project cards with a real screenshot and a repo link */
+@media screen {
+    .cover-img {
+        display: block;
+        width: 100%;
+        height: 100px;
+        object-fit: cover;
+        object-position: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .project-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        margin-top: 0.9rem;
+        font-size: 0.85rem;
+        font-weight: 500;
+        color: var(--strong);
+        text-decoration: none;
+    }
+
+    .project-link .ic:last-child {
+        color: var(--green);
+        transition: transform 0.15s;
+    }
+
+    .project-link:hover {
+        color: var(--green);
+    }
+
+    .project-link:hover .ic:last-child {
+        transform: translateX(3px);
+    }
+}
