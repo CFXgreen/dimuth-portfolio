@@ -799,6 +799,26 @@ body {
 
     /* Responsive Design */
     @media (max-width: 968px) {
+        body {
+            flex-direction: column;
+        }
+
+        .timeline {
+            padding-left: 1rem;
+        }
+
+        .timeline-item {
+            padding-left: 1.25rem;
+        }
+
+        .timeline-dot {
+            left: -1.6rem;
+        }
+
+        .timeline-content {
+            padding: 1.25rem;
+        }
+
         .sidebar {
             width: 100%;
             height: auto;
@@ -841,5 +861,38 @@ body {
         .contact-cards {
             flex-direction: column;
         }
+    }
+}
+
+/* Small phones: give text more room */
+@media screen and (max-width: 600px) {
+    .main-content {
+        padding: 1rem 0.75rem;
+    }
+
+    .hero-section,
+    .content-section {
+        padding: 1.5rem 1rem;
+    }
+
+    .timeline {
+        padding-left: 0.75rem;
+    }
+
+    .timeline-item {
+        padding-left: 1rem;
+    }
+
+    .timeline-dot {
+        left: -1.3rem;
+    }
+
+    .timeline-content {
+        padding: 1rem;
+    }
+
+    .timeline-content li,
+    .project-card-modern li {
+        font-size: 0.85rem;
     }
 }
