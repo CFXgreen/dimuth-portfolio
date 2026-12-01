@@ -152,9 +152,9 @@
             --strong: #ffffff;
             --muted: #b4b3af;
             --faint: #6f6e69;
-            --line: #2f2f2f;
-            --card: #202020;
-            --card-hover: #262626;
+            --line: #333333;
+            --card: #282828;
+            --card-hover: #303030;
             --solid: #f1f1ef;
             --solid-text: #191919;
 
@@ -943,5 +943,46 @@
         .c-soil  { background: linear-gradient(135deg, #3b2513, #422006); color: #fdba74; }
         .c-sky   { background: linear-gradient(135deg, #0c4a6e, #14532d); color: #7dd3fc; }
         .c-green { background: linear-gradient(135deg, #166534, #365314); color: #bbf7d0; }
+    }
+}
+
+/* Tiles that stand out from the background */
+@media screen {
+    .card,
+    .stat,
+    .project {
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        box-shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 6px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    .card {
+        padding: 1.2rem 1.3rem;
+    }
+
+    .card h3 {
+        font-size: 1.05rem;
+    }
+
+    .card p,
+    .card ul {
+        color: var(--text);
+    }
+
+    .tab.active {
+        background: var(--card);
+        box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06);
+    }
+}
+
+@media screen {
+    .hero-sub {
+        font-size: 1.3rem;
+        color: var(--strong);
+    }
+
+    @media (max-width: 600px) {
+        .hero-sub {
+            font-size: 1.05rem;
+        }
     }
 }
