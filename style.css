@@ -1277,7 +1277,6 @@
 
     .subpage {
         padding-top: 40px;
-        min-height: 70vh;
     }
 
     .back-link {
@@ -1336,5 +1335,39 @@
 
     .project-link:hover .ic:last-child {
         transform: translateX(3px);
+    }
+}
+
+/* Interests tiles */
+@media screen {
+    .interest-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.7rem;
+    }
+
+    .card.interest {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 0.85rem 1rem;
+        font-weight: 600;
+        color: var(--strong);
+    }
+
+    .card.interest .ic {
+        width: 34px;
+        height: 34px;
+        padding: 7px;
+        border-radius: 9px;
+        color: #4ade80;
+        background: rgba(34, 197, 94, 0.14);
+        stroke-width: 1.8;
+    }
+
+    @media (max-width: 600px) {
+        .interest-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
     }
 }
