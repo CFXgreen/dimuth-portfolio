@@ -9,7 +9,9 @@ https://cfxgreen.github.io/dimuth-portfolio/
   tools, network, permissions), stop, explain the problem in plain language, and get
   the owner's OK before trying a different route.
 - Explain changes in plain, non-technical language.
-- Don't publish to the live site (push to `main`) without the owner's go-ahead.
+- **Publishing workflow:** make changes, then show the owner a plain-language summary
+  of exactly what changed. Only after the owner says "go" (or similar), publish by
+  pushing to `main`. No pull requests needed.
 
 ## How the site is built
 
