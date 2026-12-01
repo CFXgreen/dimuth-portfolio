@@ -1243,3 +1243,62 @@
         }
     }
 }
+
+/* "Learn More" links and full-list pages */
+@media screen {
+    .learn-more {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        margin-top: 1.1rem;
+        padding: 0.45rem 0.9rem;
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--strong);
+        text-decoration: none;
+        background: var(--card);
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        border-radius: 8px;
+        transition: background 0.15s;
+    }
+
+    .learn-more:hover {
+        background: var(--card-hover);
+    }
+
+    .learn-more .ic {
+        color: var(--green);
+        transition: transform 0.15s;
+    }
+
+    .learn-more:hover .ic {
+        transform: translateX(3px);
+    }
+
+    .subpage {
+        padding-top: 40px;
+        min-height: 70vh;
+    }
+
+    .back-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        margin-bottom: 1.25rem;
+        font-size: 0.85rem;
+        color: var(--muted);
+        text-decoration: none;
+    }
+
+    .back-link:hover {
+        color: var(--strong);
+    }
+
+    .back-link .back {
+        transform: rotate(180deg);
+    }
+
+    .page-title {
+        font-size: 1.75rem;
+    }
+}

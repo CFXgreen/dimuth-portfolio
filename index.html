@@ -40,9 +40,9 @@
             <nav class="site-nav" aria-label="Sections">
                 <a href="#about">About</a>
                 <a href="#nutshell">Nutshell</a>
+                <a href="#publications">Publications</a>
                 <a href="#projects">Projects</a>
                 <a href="#hobbies">Hobbies</a>
-                <a href="#publications">Publications</a>
                 <a href="#contact">Contact</a>
             </nav>
         </div>
@@ -70,7 +70,7 @@
 
         <!-- About -->
         <section id="about" class="section container">
-            <h2 class="section-title">About me</h2>
+            <h2 class="section-title">About Me</h2>
             <div class="about-grid">
                 <div class="about-main">
                     <div class="about-text">
@@ -92,8 +92,8 @@
 
         <!-- Me in a nutshell -->
         <section id="nutshell" class="section container">
-            <h2 class="section-title">Me in a nutshell</h2>
-            <div class="tabs" role="tablist" aria-label="Me in a nutshell">
+            <h2 class="section-title">Me in a Nutshell</h2>
+            <div class="tabs" role="tablist" aria-label="Me in a Nutshell">
                 <button class="tab active" role="tab" aria-selected="true" aria-controls="tab-skills" id="t-skills">Skills</button>
                 <button class="tab" role="tab" aria-selected="false" aria-controls="tab-experience" id="t-experience">Experience</button>
                 <button class="tab" role="tab" aria-selected="false" aria-controls="tab-education" id="t-education">Education</button>
@@ -101,12 +101,12 @@
 
             <div class="tab-panel" id="tab-skills" role="tabpanel" aria-labelledby="t-skills">
                 <div class="card-grid">
-                    <div class="card"><h3><svg class="ic"><use href="#i-code"/></svg> Programming languages</h3><p>R, Python, C++, MATLAB, Java, LaTeX</p></div>
-                    <div class="card"><h3><svg class="ic"><use href="#i-cpu"/></svg> HPC &amp; parallel computing</h3><p>CUDA, OpenMP, MPI</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-code"/></svg> Programming Languages</h3><p>R, Python, C++, MATLAB, Java, LaTeX</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-cpu"/></svg> HPC &amp; Parallel Computing</h3><p>CUDA, OpenMP, MPI</p></div>
                     <div class="card"><h3><svg class="ic"><use href="#i-cube"/></svg> Simulation &amp; CAD</h3><p>Ansys, SolidWorks, Simulink</p></div>
-                    <div class="card"><h3><svg class="ic"><use href="#i-brain"/></svg> AI &amp; machine learning</h3><p>Random Forest, CNNs, predictive modeling</p></div>
-                    <div class="card"><h3><svg class="ic"><use href="#i-wind"/></svg> Computational fluid dynamics</h3><p>Airflow, heat &amp; mass transfer, ventilation design</p></div>
-                    <div class="card"><h3><svg class="ic"><use href="#i-file"/></svg> Other research areas</h3><p>Life Cycle Assessment, UWB sensor systems</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-brain"/></svg> AI &amp; Machine Learning</h3><p>Random Forest, CNNs, predictive modeling</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-wind"/></svg> Computational Fluid Dynamics</h3><p>Airflow, heat &amp; mass transfer, ventilation design</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-file"/></svg> Other Research Areas</h3><p>Life Cycle Assessment, UWB sensor systems</p></div>
                 </div>
             </div>
 
@@ -139,12 +139,41 @@
 
             <div class="tab-panel" id="tab-education" role="tabpanel" aria-labelledby="t-education" hidden>
                 <div class="card-grid two">
-                    <div class="card"><h3><svg class="ic"><use href="#i-grad"/></svg> Ph.D., Biological Systems Engineering</h3><p>Minor in Mechanical Engineering</p><p class="card-sub">UW-Madison · Jan 2023 – May 2026</p></div>
-                    <div class="card"><h3><svg class="ic"><use href="#i-grad"/></svg> M.S., Biological Systems Engineering</h3><p class="card-sub">UW-Madison · Jan 2021 – Dec 2023</p></div>
-                    <div class="card"><h3><svg class="ic"><use href="#i-grad"/></svg> Graduate Coursework, Computer Science</h3><p>Machine Learning and Cloud Computing</p><p class="card-sub">UW-Whitewater · Jun 2020 – Dec 2021</p></div>
-                    <div class="card"><h3><svg class="ic"><use href="#i-grad"/></svg> B.S., Biological Systems Engineering</h3><p class="card-sub">UW-Madison · Sep 2015 – May 2019</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-grad"/></svg> Ph.D. Biological Systems Engineering</h3><p>Minor in Mechanical Engineering</p><p class="card-sub">UW-Madison · Jan 2023 – May 2026</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-grad"/></svg> M.S. Biological Systems Engineering</h3><p class="card-sub">UW-Madison · Jan 2021 – Dec 2023</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-grad"/></svg> Graduate Coursework in Computer Science</h3><p>Machine Learning and Cloud Computing</p><p class="card-sub">UW-Whitewater · Jun 2020 – Dec 2021</p></div>
+                    <div class="card"><h3><svg class="ic"><use href="#i-grad"/></svg> B.S. Biological Systems Engineering</h3><p class="card-sub">UW-Madison · Sep 2015 – May 2019</p></div>
                 </div>
             </div>
+        </section>
+
+        <!-- Publications -->
+        <section id="publications" class="section container">
+            <h2 class="section-title">Publications</h2>
+            <div class="pub-list">
+                <article class="pub">
+                    <span class="tag t-blue">2024</span>
+                    <div>
+                        <p class="pub-title">MmCows: A Multimodal Dataset for Dairy Cattle Monitoring</p>
+                        <p class="pub-meta">Vu, H., Prabhune, O. C., Raskar, U., <strong>Panditharatne, D.</strong>, Chung, H., Choi, C., &amp; Kim, Y. · <em>Advances in Neural Information Processing Systems</em>, 37, 59451-59467.</p>
+                    </div>
+                </article>
+                <article class="pub">
+                    <span class="tag t-blue">2024</span>
+                    <div>
+                        <p class="pub-title">Application of computational fluid dynamics to improve scraped surface freezer operation for producing frozen desserts</p>
+                        <p class="pub-meta"><strong>Panditharatne, D.</strong>, Gallagher, L., Chung, H., Jung, S., Hartel, R., &amp; Choi, C. Y. · <em>Journal of the ASABE</em>, 67(4), 865-878.</p>
+                    </div>
+                </article>
+                <article class="pub">
+                    <span class="tag t-blue">2023</span>
+                    <div>
+                        <p class="pub-title">Evaluation and Optimization of a Positive-Pressure Precision Ventilation System to Prevent Heat Stress for Dairy Cattle</p>
+                        <p class="pub-meta">Chung, H., <strong>Panditharatne, D.</strong>, Nordlund, K. V., &amp; Choi, C. · <em>Design and Control of Dairy Housing Microclimate using Advanced Sensor Networks and Simulation Tools</em>, 86.</p>
+                    </div>
+                </article>
+            </div>
+            <a class="learn-more" href="publications.html">Learn More <svg class="ic"><use href="#i-arrow"/></svg></a>
         </section>
 
         <!-- Projects -->
@@ -175,28 +204,13 @@
                         <div class="tags"><span class="tag t-gray">C</span><span class="tag t-orange">MATLAB</span><span class="tag t-orange">Ansys</span></div>
                     </div>
                 </article>
-                <article class="project">
-                    <div class="cover c-sky" aria-hidden="true"><svg class="cover-ic"><use href="#i-cube"/></svg></div>
-                    <div class="project-body">
-                        <h3>Cloud-Based Course Webpage</h3>
-                        <p>Scalable course webpage on Google Cloud built from containerized microservices, with MongoDB storage and Kubernetes orchestration.</p>
-                        <div class="tags"><span class="tag t-blue">GCP</span><span class="tag t-green">Kubernetes</span><span class="tag t-gray">Docker</span><span class="tag t-green">MongoDB</span></div>
-                    </div>
-                </article>
-                <article class="project">
-                    <div class="cover c-green" aria-hidden="true"><svg class="cover-ic"><use href="#i-wind"/></svg></div>
-                    <div class="project-body">
-                        <h3>Targeted Cooling for Dairy Cows</h3>
-                        <p>Capstone project: CFD simulations to find optimal fan angles for targeted cooling, validated against wind-tunnel heat loss data.</p>
-                        <div class="tags"><span class="tag t-green">CFD</span><span class="tag t-brown">SolidWorks</span><span class="tag t-gray">Capstone</span></div>
-                    </div>
-                </article>
             </div>
+            <a class="learn-more" href="projects.html">Learn More <svg class="ic"><use href="#i-arrow"/></svg></a>
         </section>
 
         <!-- Hobby projects -->
         <section id="hobbies" class="section container">
-            <h2 class="section-title">Hobby projects</h2>
+            <h2 class="section-title">Hobby Projects</h2>
             <p class="section-intro">Side projects, tinkering and things I'm curious about outside of research.</p>
             <div class="card-grid">
                 <!-- To add a hobby project, copy this block and fill it in:
@@ -212,58 +226,9 @@
             </div>
         </section>
 
-        <!-- Publications -->
-        <section id="publications" class="section container">
-            <h2 class="section-title">Publications</h2>
-            <div class="pub-list">
-                <article class="pub">
-                    <span class="tag t-blue">2024</span>
-                    <div>
-                        <p class="pub-title">MmCows: A Multimodal Dataset for Dairy Cattle Monitoring</p>
-                        <p class="pub-meta">Vu, H., Prabhune, O. C., Raskar, U., <strong>Panditharatne, D.</strong>, Chung, H., Choi, C., &amp; Kim, Y. · <em>Advances in Neural Information Processing Systems</em>, 37, 59451-59467.</p>
-                    </div>
-                </article>
-                <article class="pub">
-                    <span class="tag t-blue">2024</span>
-                    <div>
-                        <p class="pub-title">Application of computational fluid dynamics to improve scraped surface freezer operation for producing frozen desserts</p>
-                        <p class="pub-meta"><strong>Panditharatne, D.</strong>, Gallagher, L., Chung, H., Jung, S., Hartel, R., &amp; Choi, C. Y. · <em>Journal of the ASABE</em>, 67(4), 865-878.</p>
-                    </div>
-                </article>
-                <article class="pub">
-                    <span class="tag t-blue">2023</span>
-                    <div>
-                        <p class="pub-title">Evaluation and Optimization of a Positive-Pressure Precision Ventilation System to Prevent Heat Stress for Dairy Cattle</p>
-                        <p class="pub-meta">Chung, H., <strong>Panditharatne, D.</strong>, Nordlund, K. V., &amp; Choi, C. · <em>Design and Control of Dairy Housing Microclimate using Advanced Sensor Networks and Simulation Tools</em>, 86.</p>
-                    </div>
-                </article>
-                <article class="pub">
-                    <span class="tag t-gray">In prep</span>
-                    <div>
-                        <p class="pub-title">Automated heat stress detection in dairy cows from multimodal behavior monitoring</p>
-                        <p class="pub-meta"><strong>Panditharatne, D.</strong>, Vu, H., Chung, H., Choi, C. Y., &amp; Kim, Y.</p>
-                    </div>
-                </article>
-                <article class="pub">
-                    <span class="tag t-gray">In prep</span>
-                    <div>
-                        <p class="pub-title">Stall design to mitigate heat stress of dairy cattle in mechanically ventilated barns using computational fluid dynamics</p>
-                        <p class="pub-meta">Jung, S., &amp; <strong>Panditharatne, D.</strong></p>
-                    </div>
-                </article>
-                <article class="pub">
-                    <span class="tag t-gray">In prep</span>
-                    <div>
-                        <p class="pub-title">Assessment of dairy cow heat abatement with targeted cooling from a positive pressure plenum ventilation (PPPV) system</p>
-                        <p class="pub-meta"><strong>Panditharatne, D.</strong>, Karapitiya, S., Standiford, T., Ly, N., Choi, C., Akdeniz, N., Nordlund, K., &amp; Cook, N.</p>
-                    </div>
-                </article>
-            </div>
-        </section>
-
         <!-- Contact -->
         <section id="contact" class="section container">
-            <h2 class="section-title">Let's get in touch</h2>
+            <h2 class="section-title">Let's Get in Touch</h2>
             <div class="card-grid">
                 <a class="card card-link" href="mailto:panditharatn@wisc.edu"><h3><svg class="ic"><use href="#i-mail"/></svg> Email</h3><p>panditharatn@wisc.edu</p></a>
                 <a class="card card-link" href="https://www.linkedin.com/in/dimuth-panditharatne/" target="_blank" rel="noopener"><h3><svg class="ic"><use href="#i-linkedin"/></svg> LinkedIn</h3><p>dimuth-panditharatne</p></a>
