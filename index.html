@@ -187,11 +187,12 @@
             <h2 class="section-title">Projects</h2>
             <div class="project-grid">
                 <article class="project">
-                    <div class="cover c-sage" aria-hidden="true"><svg class="cover-ic"><use href="#i-cpu"/></svg></div>
+                    <img class="cover-img" src="images/fem-heat-diffusion.jpg" alt="Simulated temperature field in a square plate at three moments, relaxing toward a smooth gradient from 300 K to 310 K" width="1000" height="366" loading="lazy">
                     <div class="project-body">
-                        <h3>Multi-level Parallelism in FEM</h3>
-                        <p>High-performance finite element solver using hybrid CPU-GPU parallelism: OpenMP domain decomposition and a custom CUDA LU solver.</p>
-                        <div class="tags"><span class="tag t-blue">C++</span><span class="tag t-green">CUDA</span><span class="tag t-gray">OpenMP</span></div>
+                        <h3>Finite Element Heat Diffusion Solver</h3>
+                        <p>C++ finite element solver for 2D transient heat flow, ported from MATLAB as a team course project. A later post-mortem traced the original's impossible 15,600 K results to seven bugs; the corrected solver matches the exact solution within 0.008 K.</p>
+                        <div class="tags"><span class="tag t-blue">C++</span><span class="tag t-green">FEM</span><span class="tag t-gray">LU solver</span><span class="tag t-yellow">Python</span></div>
+                        <a class="project-link" href="https://github.com/CFXgreen/FEM-heat-diffusion" target="_blank" rel="noopener"><svg class="ic"><use href="#i-github"/></svg> View on GitHub <svg class="ic"><use href="#i-arrow"/></svg></a>
                     </div>
                 </article>
                 <article class="project">
